@@ -14,7 +14,7 @@
   <meta property="og:description" content="15 народов — у каждого свой рост, особенность и способность.">
   <meta property="og:url" content="https://mineream.ru/races.html">
   <meta property="og:image" content="https://mineream.ru/assets/spawn-bridge.webp?v=2">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <div class="page-shell">
@@ -81,7 +81,31 @@
 
       <section class="section races-section">
         <div class="container">
-          <p class="races-intro">У каждого народа свой рост, особенность и способность на <b>Shift + F</b>. Расу выбирают в начале игры, сменить её можно Эликсиром Забвения.</p>
+          <section class="elixir-card" aria-labelledby="elixir-title">
+            <div class="elixir-text">
+              <time>Смена расы</time>
+              <h2 id="elixir-title">Эликсир Забвения</h2>
+              <p>Надоел свой народ? Свари эликсир на верстаке и выпей: ты забудешь, кем был, а потом выберешь новую расу. Перезарядки нет.</p>
+            </div>
+            <div class="elixir-craft" aria-label="Крафт: 8 Фрагментов Души вокруг бутылки воды">
+              <div class="craft-grid">
+                <span><img src="assets/fragment-prefix.webp?v=2" alt="Фрагмент Души"></span>
+                <span><img src="assets/fragment-prefix.webp?v=2" alt=""></span>
+                <span><img src="assets/fragment-prefix.webp?v=2" alt=""></span>
+                <span><img src="assets/fragment-prefix.webp?v=2" alt=""></span>
+                <span class="is-water"><img src="assets/water-bottle.webp" alt="Бутылка воды"></span>
+                <span><img src="assets/fragment-prefix.webp?v=2" alt=""></span>
+                <span><img src="assets/fragment-prefix.webp?v=2" alt=""></span>
+                <span><img src="assets/fragment-prefix.webp?v=2" alt=""></span>
+                <span><img src="assets/fragment-prefix.webp?v=2" alt=""></span>
+              </div>
+              <span class="craft-arrow" aria-hidden="true">→</span>
+              <div class="craft-result">
+                <img src="assets/elixir-oblivion.webp" alt="Эликсир Забвения">
+              </div>
+            </div>
+            <p class="elixir-recipe"><b>8 Фрагментов Души</b> + <b>бутылка воды</b> в центре</p>
+          </section>
           <div class="race-grid">
             <article class="race-card race-human race-card-wide">
               <time>Обычный мир</time>
