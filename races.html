@@ -7,13 +7,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <title>Расы - MineReam</title>
-  <meta name="description" content="Пять рас MineReam Medieval: Человек, Эльф, Гном, Огнерождённый и Пустотник. Сильные и слабые стороны каждого народа.">
+  <meta name="description" content="15 рас MineReam Medieval: от людей и дварфов до вампиров и великанов. Силы, слабости и способность каждого народа.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MineReam Medieval">
   <meta property="og:title" content="Расы MineReam Medieval">
-  <meta property="og:description" content="Человек, Эльф, Гном, Огнерождённый и Пустотник — у каждого народа свои силы и слабости.">
+  <meta property="og:description" content="15 народов — у каждого свой рост, особенность и способность.">
   <meta property="og:url" content="https://mineream.ru/races.html">
-  <meta property="og:image" content="https://mineream.ru/assets/spawn-bridge.webp">
+  <meta property="og:image" content="https://mineream.ru/assets/spawn-bridge.webp?v=2">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -81,11 +81,12 @@
 
       <section class="section races-section">
         <div class="container">
+          <p class="races-intro">У каждого народа свой рост, особенность и способность на <b>Shift + F</b>. Расу выбирают в начале игры, сменить её можно Эликсиром Забвения.</p>
           <div class="race-grid">
             <article class="race-card race-human race-card-wide">
               <time>Обычный мир</time>
               <h2>Человек</h2>
-              <p>Самый распространённый народ. Без особых сил, но и без слабостей — хороший выбор для первого персонажа.</p>
+              <p>Самый распространённый народ без особых сил и без слабостей — лучший выбор для первого персонажа.</p>
               <ul class="race-traits">
                 <li class="is-note">Обычные рост, скорость и сила</li>
                 <li>Никаких штрафов: подходит для любого стиля игры</li>
@@ -93,52 +94,188 @@
             </article>
 
             <article class="race-card race-elf">
-              <time>Обычный мир</time>
+              <time>Дитя лесов</time>
               <h2>Эльф</h2>
-              <p>Лёгкий и быстрый народ лесов. Уходит от опасности раньше, чем она успевает догнать.</p>
+              <p>Лёгкий и быстрый народ лесов, который уходит от опасности раньше, чем она догонит.</p>
               <ul class="race-traits">
-                <li>Бегает быстрее остальных</li>
-                <li>Прыгает выше</li>
-                <li>Мягче приземляется — меньше урона от падения</li>
-                <li class="is-minus">Слабее в ближнем бою</li>
-                <li class="is-note">Чуть ниже человека</li>
+                <li>Быстрее бегает и выше прыгает</li>
+                <li>Мягче приземляется</li>
+                <li class="is-skill">Shift + F — рывок вперёд</li>
+                <li class="is-minus">Огонь ранит сильнее</li>
+                <li class="is-note">Ниже человека</li>
               </ul>
             </article>
 
             <article class="race-card race-dwarf">
-              <time>Обычный мир</time>
-              <h2>Гном</h2>
-              <p>Крепкий подгорный народ. Лучший шахтёр и упрямый боец, которого трудно сдвинуть с места.</p>
+              <time>Дитя гор</time>
+              <h2>Дварф</h2>
+              <p>Крепкий подгорный народ, лучший шахтёр, чующий камень и руду.</p>
               <ul class="race-traits">
                 <li>Копает быстрее</li>
-                <li>Почти не отлетает от ударов</li>
-                <li class="is-minus">Медленнее ходит</li>
+                <li>Под землёй видит во тьме</li>
+                <li class="is-skill">Shift + F — чует руду рядом</li>
+                <li class="is-minus">Ходит медленнее</li>
+                <li class="is-minus">Под водой тонет и слепнет</li>
                 <li class="is-note">Самый низкий народ</li>
+              </ul>
+            </article>
+
+            <article class="race-card race-orc">
+              <time>Дитя битв</time>
+              <h2>Орк</h2>
+              <p>Воинственный народ, который в жаркой схватке становится только сильнее.</p>
+              <ul class="race-traits">
+                <li>Бьёт сильнее</li>
+                <li>В бою получает прилив сил</li>
+                <li class="is-skill">Shift + F — боевой клич</li>
+                <li class="is-minus">Голод приходит быстрее</li>
+                <li class="is-note">Выше человека</li>
+              </ul>
+            </article>
+
+            <article class="race-card race-giant">
+              <time>Дитя скал</time>
+              <h2>Великан</h2>
+              <p>Древний народ с каменным телом, перешагивающий то, что другим приходится обходить.</p>
+              <ul class="race-traits">
+                <li>Каменное тело</li>
+                <li>Шагает через блок</li>
+                <li>В горах получает прилив сил</li>
+                <li class="is-skill">Shift + F — каменная кожа</li>
+                <li class="is-minus">Медленнее ходит</li>
+                <li class="is-note">Огромный рост</li>
+              </ul>
+            </article>
+
+            <article class="race-card race-dryad">
+              <time>Дитя цветов</time>
+              <h2>Дриад</h2>
+              <p>Дитя цветущих лесов, которое лечит союзников и дружит с пчёлами.</p>
+              <ul class="race-traits">
+                <li>Пчёлы не жалят</li>
+                <li>В цветочных землях получает прилив сил</li>
+                <li class="is-skill">Shift + F — лечит всех рядом</li>
+                <li class="is-minus">Жара и Ад отнимают силы</li>
+                <li class="is-note">Низкий рост</li>
+              </ul>
+            </article>
+
+            <article class="race-card race-marsh">
+              <time>Дитя топей</time>
+              <h2>Болотник</h2>
+              <p>Житель топей и туманов, для которого яд — не угроза, а оружие.</p>
+              <ul class="race-traits">
+                <li>Быстрее замахивается</li>
+                <li>Яд не ранит</li>
+                <li>На болотах получает прилив сил</li>
+                <li class="is-skill">Shift + F — ядовитый туман</li>
+                <li class="is-minus">Снега замедляют</li>
+                <li class="is-note">Чуть ниже человека</li>
+              </ul>
+            </article>
+
+            <article class="race-card race-triton">
+              <time>Дитя глубин</time>
+              <h2>Тритон</h2>
+              <p>Народ глубин, который в воде дома, а на суше чувствует себя чужим.</p>
+              <ul class="race-traits">
+                <li>Под водой плавает быстрее</li>
+                <li>В воде получает прилив сил</li>
+                <li class="is-skill">Shift + F — волна</li>
+                <li class="is-minus">На суше медленнее</li>
+                <li class="is-note">Чуть ниже человека</li>
+              </ul>
+            </article>
+
+            <article class="race-card race-frost">
+              <time>Дитя льдов</time>
+              <h2>Инеевик</h2>
+              <p>Северный народ, рождённый во льдах, для которого зима — родной дом.</p>
+              <ul class="race-traits">
+                <li>Мороз не ранит</li>
+                <li>В снегах получает прилив сил</li>
+                <li class="is-skill">Shift + F — заморозка</li>
+                <li class="is-minus">Огонь горит на нём дольше</li>
+                <li class="is-note">Чуть выше человека</li>
               </ul>
             </article>
 
             <article class="race-card race-fireborn">
               <time>Дитя Ада</time>
               <h2>Огнерождённый</h2>
-              <p>Народ, рождённый в пламени. Огонь ему не враг — враг ему вода.</p>
+              <p>Народ, рождённый в пламени: огонь ему не враг, враг ему вода.</p>
               <ul class="race-traits">
-                <li>Не горит: огонь, лава и магма не наносят урона</li>
-                <li>Бьёт сильнее остальных</li>
-                <li class="is-minus">Атакует медленнее</li>
-                <li class="is-minus">Вода ранит — каждую секунду в ней отнимает здоровье</li>
+                <li>Огонь и лава не вредят</li>
+                <li>Удары поджигают</li>
+                <li>В землях Ада получает прилив сил</li>
+                <li class="is-skill">Shift + F — поджог вокруг</li>
+                <li class="is-minus">Вода и дождь жгут</li>
                 <li class="is-note">Чуть выше человека</li>
+              </ul>
+            </article>
+
+            <article class="race-card race-seraph">
+              <time>Дитя небес</time>
+              <h2>Серафид</h2>
+              <p>Лёгкий крылатый народ, которого земля держит слабее остальных.</p>
+              <ul class="race-traits">
+                <li>Лёгкое тело</li>
+                <li>Мягче приземляется</li>
+                <li class="is-skill">Shift + F — взлёт</li>
+                <li class="is-minus">Тяжёлая броня замедляет</li>
+                <li class="is-note">Обычный рост</li>
               </ul>
             </article>
 
             <article class="race-card race-voidborn">
               <time>Дитя Края</time>
               <h2>Пустотник</h2>
-              <p>Высокий и молчаливый народ пустоты. Дотягивается туда, куда другим не достать.</p>
+              <p>Высокий и молчаливый народ пустоты, дотягивающийся туда, куда другим не достать.</p>
               <ul class="race-traits">
-                <li>Дальше достаёт руками — и блоки, и существ</li>
-                <li>Мягче приземляется — меньше урона от падения</li>
-                <li class="is-minus">Слабее в ближнем бою</li>
-                <li class="is-note">Самый высокий народ</li>
+                <li>Дальше достаёт руками</li>
+                <li>Эндермены не трогают</li>
+                <li>В землях Энда получает прилив сил</li>
+                <li class="is-skill">Shift + F — телепорт</li>
+                <li class="is-minus">Вода и дождь ранят</li>
+                <li class="is-note">Высокий рост</li>
+              </ul>
+            </article>
+
+            <article class="race-card race-werewolf">
+              <time>Дитя луны</time>
+              <h2>Оборотень</h2>
+              <p>Днём обычный путник, а ночью в нём просыпается зверь.</p>
+              <ul class="race-traits">
+                <li>Ночью превращается в зверя</li>
+                <li class="is-skill">Shift + F — чует живых</li>
+                <li class="is-minus">Растения не насыщают</li>
+                <li class="is-note">Обычный рост, ночью выше</li>
+              </ul>
+            </article>
+
+            <article class="race-card race-shadow">
+              <time>Дитя тьмы</time>
+              <h2>Тенерождённый</h2>
+              <p>Народ, рождённый во тьме: в тени силён, на свету слаб.</p>
+              <ul class="race-traits">
+                <li>Во тьме получает прилив сил</li>
+                <li class="is-skill">Shift + F — невидимость</li>
+                <li class="is-minus">Свет лишает сил</li>
+                <li class="is-note">Чуть ниже человека</li>
+              </ul>
+            </article>
+
+            <article class="race-card race-vampire">
+              <time>Дитя ночи</time>
+              <h2>Вампир</h2>
+              <p>Бессмертный ночной охотник, для которого солнце смертельно.</p>
+              <ul class="race-traits">
+                <li>Нежить не трогает</li>
+                <li>Ночью получает прилив сил</li>
+                <li class="is-skill">Shift + F — пьёт жизнь</li>
+                <li class="is-minus">Солнце сжигает</li>
+                <li class="is-minus">Зелья лечения ранят</li>
+                <li class="is-note">Обычный рост</li>
               </ul>
             </article>
           </div>

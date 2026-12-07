@@ -2841,7 +2841,23 @@ h3 {
 .race-elf { --race: #8fd18a; }
 .race-dwarf { --race: #d9a33d; }
 .race-fireborn { --race: #e8742a; }
-.race-voidborn { --race: #b48cff; }
+.race-voidborn { --race: #a77be0; }
+.race-dwarf { --race: #b8862e; }
+.race-elf { --race: #7fb069; }
+.race-fireborn { --race: #e0582e; }
+.race-orc { --race: #7c9a3f; }
+.race-giant { --race: #a39e93; }
+.race-dryad { --race: #e89bc4; }
+.race-marsh { --race: #7fa34a; }
+.race-triton { --race: #4fb8c9; }
+.race-frost { --race: #a8e0f0; }
+.race-seraph { --race: #f2e3a0; }
+.race-werewolf { --race: #b09a7e; }
+.race-shadow { --race: #8a84b8; }
+.race-vampire { --race: #c2304a; }
+.race-traits li.is-skill::before { content: "✦"; color: var(--race); }
+.race-traits li.is-skill { color: var(--text); font-weight: 700; }
+.races-intro { margin: 0 0 18px; color: var(--muted); max-width: 760px; }
 @media (max-width: 760px) {
   .race-grid { grid-template-columns: 1fr; }
 }
@@ -3220,4 +3236,5 @@ button.map-link {
     height: auto;
     aspect-ratio: 1 / 1;
   }
-}
+}.race-stars { letter-spacing: 1px; }
+.race-stars i { font-style: normal; opacity: .25; }
