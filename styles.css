@@ -873,7 +873,7 @@ h3 {
     radial-gradient(circle at 50% 42%, rgba(173, 243, 253, 0.16), transparent 34%),
     radial-gradient(circle at 50% 58%, rgba(217, 163, 61, 0.11), transparent 30%),
     #05080b;
-  transition: opacity 0.75s ease, visibility 0.75s ease;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
 }
 .site-loader::before {
   content: "";
@@ -898,7 +898,7 @@ h3 {
   z-index: 1;
   width: min(560px, 84vw);
   filter: drop-shadow(0 0 24px rgba(173, 243, 253, 0.38)) drop-shadow(0 22px 32px rgba(0, 0, 0, 0.55));
-  animation: loaderLogo 1.15s ease both;
+  animation: loaderLogo 0.5s ease both;
 }
 .site-loader-line {
   position: absolute;
@@ -913,7 +913,7 @@ h3 {
   width: 42%;
   height: 100%;
   background: linear-gradient(90deg, transparent, var(--cyan), transparent);
-  animation: loaderLine 1.35s ease-in-out infinite;
+  animation: loaderLine 0.7s ease-in-out infinite;
 }
 .site-loader.is-hidden {
   opacity: 0;
@@ -3183,13 +3183,13 @@ body::before {
   background: linear-gradient(90deg, rgba(7, 11, 15, 0.9), rgba(7, 11, 15, 0.3));
 }/* Шапки внутренних страниц: картинка плавно уходит в фон, без линии снизу */
 .rules-hero {
-  --hero-img: url("assets/hero-world.webp");
+  --hero-img: url("assets/spawn-bridge.webp?v=2");
   position: relative;
   isolation: isolate;
   border-bottom: 0;
   background: none;
 }
-.guides-hero { --hero-img: url("assets/hero-world.webp"); background: none; }
+.guides-hero { --hero-img: url("assets/spawn-bridge.webp?v=2"); background: none; }
 .rules-hero::before {
   content: "";
   position: absolute;
@@ -3290,4 +3290,187 @@ button.map-link {
 @media (max-width: 760px) {
   .guide-card-wide { grid-template-columns: 1fr; }
   .guide-card-wide > img { height: auto; }
+}
+
+/* Главная 2026-12: одна шапка — фон спавна, IP одной кнопкой */
+.hero-section { min-height: 0; padding: 170px 0 120px; }
+.hero-bg img { opacity: 0.85; object-position: center 60%; }
+.hero-bg::after { background: linear-gradient(90deg, rgba(7, 11, 15, 0.9) 0%, rgba(7, 11, 15, 0.55) 45%, rgba(7, 11, 15, 0.05) 100%); }
+.hero-main { position: relative; display: grid; justify-items: start; gap: 22px; }
+.hero-main h1 { margin: 0; }
+.hero-lead { margin: 0; max-width: 560px; color: var(--muted); font-size: clamp(17px, 1.6vw, 20px); }
+.hero-join { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px; }
+.hero-join .hero-action { display: inline-flex; align-items: center; }
+.hero-sub { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; color: var(--faint); font-size: 13px; font-weight: 700; }
+.hero-sub .hero-online-status { margin: 0; font-size: 13px; }
+.hero-sub-dot { color: var(--blue); }
+@media (max-width: 640px) {
+  .hero-section { padding: 120px 0 72px; }
+  .hero-join { width: 100%; }
+  .hero-join .hero-action { flex: 1 1 100%; justify-content: center; }
+  .hero-sub-dot { display: none; }
+  .hero-sub { flex-direction: column; align-items: flex-start; }
+}
+/* Кнопки берут шрифт сайта (по умолчанию браузер ставит системный) */
+button, input, select, textarea { font-family: inherit; }
+.hero-sub, .hero-sub .hero-online-status { font-size: 13px; font-weight: 700; color: var(--muted); }
+.hero-sub .status-text { opacity: 1; }
+
+/* Окно выбора IP */
+.ip-modal { position: fixed; inset: 0; z-index: 300; display: grid; place-items: center; padding: 20px; background: rgba(3, 6, 9, 0.72); backdrop-filter: blur(6px); animation: lightboxFade 0.18s ease; }
+.ip-modal[hidden] { display: none; }
+.ip-modal-card { position: relative; width: min(440px, 100%); padding: 28px; border: 1px solid var(--line-strong); background: var(--panel-solid); box-shadow: var(--shadow); }
+.ip-modal-card h3 { margin: 0 0 6px; font-size: 24px; }
+.ip-modal-card > p { margin: 0 0 18px; color: var(--muted); }
+.ip-modal-close { position: absolute; top: 10px; right: 12px; width: 36px; height: 36px; border: 0; background: none; color: var(--faint); font-size: 26px; cursor: pointer; }
+.ip-modal-close:hover { color: var(--text); }
+.ip-modal-list { display: grid; gap: 10px; }
+.ip-option { display: grid; gap: 2px; padding: 14px 18px; border: 1px solid var(--line); background: rgba(238, 242, 233, 0.04); color: var(--text); text-align: left; cursor: pointer; transition: border-color 0.18s ease, background 0.18s ease; }
+.ip-option:hover, .ip-option:focus-visible { border-color: var(--cyan); background: rgba(173, 243, 253, 0.08); outline: none; }
+.ip-option-title { color: var(--cyan); font-size: 11px; font-weight: 900; letter-spacing: 0.14em; text-transform: uppercase; }
+.ip-option strong { font-size: 20px; }
+.ip-option small { color: var(--faint); font-size: 12px; font-weight: 700; }
+.ip-option.is-copied { border-color: #6f9c70; }
+.ip-option.is-copied small { color: #8fc490; }
+/* Шапка главной по центру */
+.hero-main { justify-items: center; text-align: center; }
+.hero-lead { margin-inline: auto; }
+.hero-join, .hero-sub { justify-content: center; }
+.hero-bg::after { background: radial-gradient(ellipse at 50% 45%, rgba(7, 11, 15, 0.5) 0%, rgba(7, 11, 15, 0.82) 70%); }
+@media (max-width: 640px) {
+  .hero-sub { align-items: center; }
+}
+/* Витрины крафтов в гайдах (как у Эликсира Забвения, только меньше) */
+.craft-mini { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
+.craft-mini .craft-grid { grid-template-columns: repeat(3, 34px); gap: 3px; padding: 4px; }
+.craft-mini .craft-grid span { width: 34px; height: 34px; }
+.craft-mini .craft-grid img { width: 26px; height: 26px; object-fit: contain; image-rendering: pixelated; }
+.craft-mini .craft-grid img[src*="great-prefix"] { image-rendering: auto; }
+.craft-mini .craft-arrow { color: var(--cyan); font-size: 24px; }
+.craft-mini .craft-result { width: 72px; height: 72px; background: radial-gradient(circle, rgba(173, 243, 253, 0.16), transparent 70%); }
+.craft-mini .craft-result img { width: 62px; height: 62px; object-fit: contain; image-rendering: auto; filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.5)); animation: none; }
+.craft-mini .craft-result img[src*="campfire"] { image-rendering: pixelated; width: 48px; height: 48px; }
+.craft-panel { margin-top: 16px; padding: 22px; border: 1px solid var(--line); background: rgba(18, 25, 31, 0.7); }
+.craft-panel h4 { margin: 0 0 4px; }
+.craft-panel-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 22px; }
+.craft-panel figure { margin: 0; }
+.craft-panel figcaption { margin-top: 6px; color: var(--muted); font-size: 13px; font-weight: 800; }
+@media (max-width: 560px) {
+  .craft-panel-grid { grid-template-columns: 1fr; }
+}
+.hero-sub-dot { color: var(--blue); font-weight: 900; }
+
+/* В карточках тотема и ключа предмет уже показан слева — в крафте только сетка */
+.private-tool-card .craft-mini .craft-arrow, .private-tool-card .craft-mini .craft-result { display: none; }
+
+/* Кнопка и окно «Как скрафтить» */
+.craft-source { display: none; }
+/* «Как скрафтить» в том же стиле, что «Открыть рецепты» (.guide-open-link) */
+.craft-open { display: inline-flex; margin-top: 14px; padding: 0; border: 0; background: transparent; color: var(--cyan); font-size: inherit; font-weight: 900; cursor: pointer; }
+.craft-modal-card { width: min(520px, 100%); text-align: center; }
+.craft-modal-label { color: var(--cyan); font-size: 11px; font-weight: 900; letter-spacing: 0.16em; text-transform: uppercase; }
+.craft-modal-card h3 { margin: 6px 0 20px; font-size: 26px; }
+.craft-modal-body .craft-mini { justify-content: center; gap: 18px; margin: 0; }
+.craft-modal-body .craft-grid { grid-template-columns: repeat(3, 52px); gap: 4px; padding: 6px; }
+.craft-modal-body .craft-grid span { width: 52px; height: 52px; }
+.craft-modal-body .craft-grid img { width: 40px; height: 40px; }
+.craft-modal-body .craft-arrow { display: inline; color: var(--cyan); font-size: 34px; }
+.craft-modal-body .craft-result { display: grid; width: 128px; height: 128px; background: radial-gradient(circle, rgba(173, 243, 253, 0.28), transparent 70%); }
+.craft-modal-body .craft-result img { width: 112px; height: 112px; filter: drop-shadow(0 0 14px rgba(173, 243, 253, 0.45)); animation: elixir-float 3.2s ease-in-out infinite; }
+.craft-modal-body .craft-result img[src*="campfire"] { width: 80px; height: 80px; image-rendering: pixelated; }
+.craft-modal-body .craft-panel-grid { grid-template-columns: 1fr 1fr; gap: 18px 10px; }
+.craft-modal-body .craft-panel-grid .craft-grid { grid-template-columns: repeat(3, 30px); gap: 2px; padding: 3px; }
+.craft-modal-body .craft-panel-grid .craft-grid span { width: 30px; height: 30px; }
+.craft-modal-body .craft-panel-grid .craft-grid img { width: 23px; height: 23px; }
+.craft-modal-body .craft-panel-grid .craft-mini { gap: 8px; }
+.craft-modal-body .craft-panel-grid .craft-arrow { font-size: 20px; }
+.craft-modal-body .craft-panel-grid .craft-result { width: 70px; height: 70px; }
+.craft-modal-body .craft-panel-grid .craft-result img { width: 62px; height: 62px; animation: none; }
+.craft-modal-body figure { margin: 0; }
+.craft-modal-body figcaption { margin-top: 6px; color: var(--muted); font-size: 13px; font-weight: 800; }
+@media (max-width: 560px) {
+  .craft-modal-body .craft-mini { gap: 10px; }
+  .craft-modal-body .craft-grid { grid-template-columns: repeat(3, 40px); }
+  .craft-modal-body .craft-grid span { width: 40px; height: 40px; }
+  .craft-modal-body .craft-grid img { width: 30px; height: 30px; }
+  .craft-modal-body .craft-result { width: 90px; height: 90px; }
+  .craft-modal-body .craft-result img { width: 80px; height: 80px; }
+  .craft-modal-body .craft-panel-grid { grid-template-columns: 1fr; }
+}
+/* Окно крафта: одна плашка, без рамки вокруг сетки — ячейки мягкие, свечение у результата */
+.craft-modal-card { border: 0; padding: 34px 30px 30px; background: radial-gradient(ellipse 60% 70% at 78% 62%, rgba(173, 243, 253, 0.10), transparent 70%), linear-gradient(180deg, #131c24, #0b1117); box-shadow: 0 30px 90px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(173, 243, 253, 0.18); }
+.craft-modal-body .craft-grid { padding: 0; gap: 6px; background: none; border: 0; }
+.craft-modal-body .craft-grid span { border-radius: 6px; background: rgba(173, 243, 253, 0.045); box-shadow: inset 0 0 0 1px rgba(173, 243, 253, 0.09); }
+.craft-modal-body .craft-grid span:has(img) { background: rgba(173, 243, 253, 0.08); box-shadow: inset 0 0 0 1px rgba(173, 243, 253, 0.16); }
+.craft-modal-body .craft-grid img { filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.45)); }
+.craft-modal-body .craft-arrow { color: rgba(173, 243, 253, 0.55); font-weight: 400; }
+.craft-modal-body .craft-panel-grid .craft-grid { gap: 4px; }
+.craft-modal-body .craft-panel-grid .craft-grid span { border-radius: 4px; }
+/* Подсказка-название при наведении на ячейку или результат */
+.craft-modal-body [data-name] { position: relative; }
+.craft-modal-body [data-name]:hover::after { content: attr(data-name); position: absolute; z-index: 5; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%); padding: 5px 9px; white-space: nowrap; border: 1px solid rgba(173, 243, 253, 0.28); background: #0b1117; color: #ADF3FD; font-size: 12px; font-weight: 800; pointer-events: none; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5); }
+.craft-modal-body .craft-grid span[data-name]:hover { background: rgba(173, 243, 253, 0.16); box-shadow: inset 0 0 0 1px rgba(173, 243, 253, 0.45); }
+/* Окно мини-игр: шире, крупнее, предметы парят, подпись под предметом */
+.craft-modal-card:has(.craft-panel-grid) { width: min(760px, 100%); }
+.craft-modal-body .craft-panel-grid { gap: 26px 36px; }
+.craft-modal-body .craft-panel-grid figure { display: flex; justify-content: center; }
+.craft-modal-body .craft-panel-grid .craft-mini { gap: 12px; }
+.craft-modal-body .craft-panel-grid .craft-grid { grid-template-columns: repeat(3, 42px); gap: 5px; }
+.craft-modal-body .craft-panel-grid .craft-grid span { width: 42px; height: 42px; }
+.craft-modal-body .craft-panel-grid .craft-grid img { width: 32px; height: 32px; }
+.craft-modal-body .craft-panel-grid .craft-arrow { font-size: 24px; }
+.craft-modal-body .craft-out { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.craft-modal-body .craft-panel-grid .craft-result { width: 104px; height: 104px; }
+.craft-modal-body .craft-panel-grid .craft-result img { width: 92px; height: 92px; animation: elixir-float 3.2s ease-in-out infinite; }
+.craft-modal-body .craft-panel-grid figure:nth-child(2) .craft-result img { animation-delay: -0.8s; }
+.craft-modal-body .craft-panel-grid figure:nth-child(3) .craft-result img { animation-delay: -1.6s; }
+.craft-modal-body .craft-panel-grid figure:nth-child(4) .craft-result img { animation-delay: -2.4s; }
+.craft-modal-body .craft-out figcaption { margin: 0; color: #ADF3FD; font-size: 14px; font-weight: 800; }
+@media (max-width: 560px) {
+  .craft-modal-card { padding: 30px 16px 22px; max-height: calc(100vh - 40px); overflow-y: auto; }
+  .craft-modal-body .craft-panel-grid { gap: 22px; }
+  .craft-modal-body .craft-panel-grid .craft-grid { grid-template-columns: repeat(3, 38px); gap: 4px; }
+  .craft-modal-body .craft-panel-grid .craft-grid span { width: 38px; height: 38px; }
+  .craft-modal-body .craft-panel-grid .craft-grid img { width: 28px; height: 28px; }
+  .craft-modal-body .craft-panel-grid .craft-result { width: 90px; height: 90px; }
+  .craft-modal-body .craft-panel-grid .craft-result img { width: 78px; height: 78px; }
+}
+.craft-modal-card { max-height: calc(100vh - 40px); overflow-y: auto; }
+.craft-modal-body .craft-panel-grid figure:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.craft-mini .craft-grid img[src*="backpack-"], .craft-mini .craft-grid img[src*="chest"] { image-rendering: auto; }
+/* Ковка: две кнопки рядом, вкладки вариантов, схема плавильни */
+.craft-open + .craft-source + .craft-open { display: flex; width: fit-content; margin-top: 8px; }
+.craft-note { max-width: 520px; margin: -8px auto 16px; color: var(--muted); font-size: 14px; }
+.craft-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0 0 20px; }
+.craft-tab { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 8px; background: rgba(173, 243, 253, 0.05); box-shadow: inset 0 0 0 1px rgba(173, 243, 253, 0.1); cursor: pointer; transition: background 0.15s ease, box-shadow 0.15s ease; }
+.craft-tab:hover { background: rgba(173, 243, 253, 0.12); }
+.craft-tab.is-active { background: rgba(173, 243, 253, 0.16); box-shadow: inset 0 0 0 1px rgba(173, 243, 253, 0.6); }
+.craft-tab img { width: 36px; height: 36px; object-fit: contain; }
+.craft-variant[hidden] { display: none !important; }
+.craft-variants figure { margin: 0; display: flex; justify-content: center; }
+.craft-modal-card:has(.smeltery) { width: min(760px, 100%); }
+.craft-variants .smeltery { display: grid; grid-template-columns: 240px auto; gap: 6px 28px; align-items: center; justify-content: center; }
+.smeltery-render { grid-column: 1; grid-row: 1; width: 240px; height: 240px; object-fit: contain; filter: drop-shadow(0 0 18px rgba(173, 243, 253, 0.22)) drop-shadow(0 14px 24px rgba(0, 0, 0, 0.55)); animation: elixir-float 3.2s ease-in-out infinite; }
+.smeltery figcaption { grid-column: 1; grid-row: 2; margin: 0; color: #ADF3FD; font-size: 14px; font-weight: 800; text-align: center; }
+.smeltery-layers { grid-column: 2; grid-row: 1 / span 2; display: grid; grid-template-columns: repeat(2, auto); gap: 16px 20px; }
+.smeltery-layer { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.smeltery-layer small { color: var(--muted); font-size: 12px; font-weight: 800; }
+.craft-modal-body .smeltery-layer .craft-grid { grid-template-columns: repeat(3, 34px); gap: 4px; }
+.craft-modal-body .smeltery-layer .craft-grid span { width: 34px; height: 34px; border-radius: 5px; }
+.craft-modal-body .smeltery-layer .craft-grid img { width: 26px; height: 26px; image-rendering: pixelated; }
+@media (max-width: 560px) {
+  .craft-variants .smeltery { grid-template-columns: 1fr; justify-items: center; }
+  .smeltery-render { width: 180px; height: 180px; }
+  .smeltery figcaption { grid-row: 2; }
+  .smeltery-layers { grid-column: 1; grid-row: 2; }
+  .craft-modal-body .smeltery-layer .craft-grid { grid-template-columns: repeat(3, 30px); }
+  .craft-modal-body .smeltery-layer .craft-grid span { width: 30px; height: 30px; }
+  .craft-modal-body .smeltery-layer .craft-grid img { width: 22px; height: 22px; }
+  .craft-tab { width: 42px; height: 42px; }
+}
+.ip-modal-close:focus { outline: none; }
+.ip-modal-close:focus-visible { color: var(--cyan); }
+/* Картинка карточки гайда всегда во всю высоту плашки */
+@media (min-width: 761px) {
+  .guide-card:not(.guide-card-wide) > img[src*="assets/guide-"] { height: 100%; min-height: 100%; object-fit: cover; align-self: stretch; }
 }

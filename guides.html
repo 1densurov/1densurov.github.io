@@ -7,10 +7,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <title>Гайды - MineReam</title>
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=23">
 </head>
 <body>
-  <div class="page-shell">
+  <div class="site-loader" data-site-loader>
+    <div class="site-loader-glow"></div>
+    <img decoding="async" src="assets/mineream-prefix.webp" alt="MineReam Medieval" class="site-loader-logo">
+    <div class="site-loader-line"><span></span></div>
+  </div>  <div class="page-shell">
     <header class="site-header" data-nav>
       <div class="header-inner">
         <a class="brand" href="index.html" aria-label="MineReam Medieval">
@@ -82,7 +86,6 @@
               <a href="#territory">Приваты</a>
               <a href="#roleplay">RolePlay</a>
               <a href="#systems">Механики</a>
-              <a href="rules.html">Правила</a>
             </nav>
           </aside>
 
@@ -150,7 +153,7 @@
                     <div>
                       <time>Казначей Душ</time>
                       <h4>Владимир</h4>
-                      <p>Хранит великие души в банке. Свой банк: /mpoints balance</p>
+                      <p>Хранит великие души в банке.</p>
                       <dl class="npc-coords">
                         <div><dt>x</dt><dd>106.5</dd></div>
                         <div><dt>y</dt><dd>88.5</dd></div>
@@ -175,6 +178,7 @@
                       <time>Приват</time>
                       <h4>Тотем</h4>
                       <p>Ставится на территории и создаёт защищённые земли владельца.</p>
+                      <button class="craft-open" type="button" data-craft-title="Тотем">Как скрафтить</button><div class="craft-source" hidden><div class="craft-mini" aria-label="Крафт тотема"><div class="craft-grid"><span><img src="assets/craft/crying-obsidian.webp" alt="Плачущий обсидиан" title="Плачущий обсидиан"></span><span><img src="assets/craft/obsidian.webp" alt="Обсидиан" title="Обсидиан"></span><span><img src="assets/craft/crying-obsidian.webp" alt="Плачущий обсидиан" title="Плачущий обсидиан"></span><span><img src="assets/craft/obsidian.webp" alt="Обсидиан" title="Обсидиан"></span><span><img src="assets/great-prefix.webp?v=2" alt="Великая Душа" title="Великая Душа"></span><span><img src="assets/craft/obsidian.webp" alt="Обсидиан" title="Обсидиан"></span><span><img src="assets/craft/crying-obsidian.webp" alt="Плачущий обсидиан" title="Плачущий обсидиан"></span><span><img src="assets/craft/obsidian.webp" alt="Обсидиан" title="Обсидиан"></span><span><img src="assets/craft/crying-obsidian.webp" alt="Плачущий обсидиан" title="Плачущий обсидиан"></span></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/totem-privat.webp?v=2" alt="Тотем"></div></div></div>
                     </div>
                   </article>
                   <article class="private-tool-card">
@@ -183,6 +187,7 @@
                       <time>Доступ</time>
                       <h4>Ключ</h4>
                       <p>Открывает привязанную дверь или контейнер, если ключ есть у игрока.</p>
+                      <button class="craft-open" type="button" data-craft-title="Ключ">Как скрафтить</button><div class="craft-source" hidden><div class="craft-mini" aria-label="Крафт ключа"><div class="craft-grid"><span><img src="assets/craft/gold-ingot.webp" alt="Золотой слиток" title="Золотой слиток"></span><span><img src="assets/craft/iron-ingot.webp" alt="Железный слиток" title="Железный слиток"></span><span><img src="assets/craft/gold-ingot.webp" alt="Золотой слиток" title="Золотой слиток"></span><span><img src="assets/craft/iron-ingot.webp" alt="Железный слиток" title="Железный слиток"></span><span><img src="assets/great-prefix.webp?v=2" alt="Великая Душа" title="Великая Душа"></span><span><img src="assets/craft/iron-ingot.webp" alt="Железный слиток" title="Железный слиток"></span><span><img src="assets/craft/gold-ingot.webp" alt="Золотой слиток" title="Золотой слиток"></span><span><img src="assets/craft/iron-ingot.webp" alt="Железный слиток" title="Железный слиток"></span><span><img src="assets/craft/gold-ingot.webp" alt="Золотой слиток" title="Золотой слиток"></span></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/key-soul.webp?v=2" alt="Ключ"></div></div></div>
                     </div>
                   </article>
                 </div>
@@ -250,6 +255,47 @@
                     <time>Путь</time>
                     <h4>Костры</h4>
                     <p>Зажигай костры в разных уголках мира и перемещайся между ними через пламя.</p>
+                    <button class="craft-open" type="button" data-craft-title="Тлеющий Костёр">Как скрафтить</button><div class="craft-source" hidden><div class="craft-mini" aria-label="Крафт костра"><div class="craft-grid"><span></span><span><img src="assets/craft/stick.webp" alt="Палка" title="Палка"></span><span></span><span><img src="assets/craft/stick.webp" alt="Палка" title="Палка"></span><span><img src="assets/great-prefix.webp?v=2" alt="Великая Душа" title="Великая Душа"></span><span><img src="assets/craft/stick.webp" alt="Палка" title="Палка"></span><span><img src="assets/craft/oak-log.webp" alt="Дубовое бревно" title="Дубовое бревно"></span><span><img src="assets/craft/oak-log.webp" alt="Дубовое бревно" title="Дубовое бревно"></span><span><img src="assets/craft/oak-log.webp" alt="Дубовое бревно" title="Дубовое бревно"></span></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/campfire.webp" alt="Тлеющий Костёр"></div></div></div>
+                  </div>
+                </article>
+                <article class="guide-card">
+                  <img loading="lazy" decoding="async" src="assets/guide-backpacks.webp" alt="Рюкзаки">
+                  <div>
+                    <time>Снаряжение</time>
+                    <h4>Рюкзаки</h4>
+                    <p>Пять уровней: от кожаного до незеритового. Чтобы улучшить, положи прошлый рюкзак в центр верстака.</p>
+                    <button class="craft-open" type="button" data-craft-title="Рюкзаки">Как скрафтить</button><div class="craft-source" hidden><div class="craft-panel-grid"><figure><div class="craft-mini" aria-label="Крафт кожаного рюкзака"><div class="craft-grid"><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/string.webp?v=2" alt="Нить"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/chest.webp?v=2" alt="Сундук"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/backpack-leather.webp" alt="Кожаный рюкзак"></div></div><figcaption>Кожаный · 9 ячеек</figcaption></figure><figure><div class="craft-mini" aria-label="Крафт медного рюкзака"><div class="craft-grid"><span><img src="assets/craft/copper-ingot.webp?v=2" alt="Медный слиток"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/copper-ingot.webp?v=2" alt="Медный слиток"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/backpack-leather.webp" alt="Кожаный рюкзак"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/copper-ingot.webp?v=2" alt="Медный слиток"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/copper-ingot.webp?v=2" alt="Медный слиток"></span></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/backpack-copper.webp" alt="Медный рюкзак"></div></div><figcaption>Медный · 18 ячеек</figcaption></figure><figure><div class="craft-mini" aria-label="Крафт железного рюкзака"><div class="craft-grid"><span><img src="assets/craft/iron-ingot.webp" alt="Железный слиток"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/iron-ingot.webp" alt="Железный слиток"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/backpack-copper.webp" alt="Медный рюкзак"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/iron-ingot.webp" alt="Железный слиток"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/iron-ingot.webp" alt="Железный слиток"></span></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/backpack-iron.webp" alt="Железный рюкзак"></div></div><figcaption>Железный · 27 ячеек</figcaption></figure><figure><div class="craft-mini" aria-label="Крафт алмазного рюкзака"><div class="craft-grid"><span><img src="assets/craft/diamond.webp?v=2" alt="Алмаз"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/diamond.webp?v=2" alt="Алмаз"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/backpack-iron.webp" alt="Железный рюкзак"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/diamond.webp?v=2" alt="Алмаз"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/diamond.webp?v=2" alt="Алмаз"></span></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/backpack-diamond.webp" alt="Алмазный рюкзак"></div></div><figcaption>Алмазный · 36 ячеек</figcaption></figure><figure><div class="craft-mini" aria-label="Крафт незеритового рюкзака"><div class="craft-grid"><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/netherite-ingot.webp?v=2" alt="Незеритовый слиток"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/backpack-diamond.webp" alt="Алмазный рюкзак"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span><span><img src="assets/craft/leather.webp?v=2" alt="Кожа"></span></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/backpack-netherite.webp" alt="Незеритовый рюкзак"></div></div><figcaption>Незеритовый · 54 ячейки</figcaption></figure></div></div>
+                  </div>
+                </article>
+                <article class="guide-card">
+                  <img loading="lazy" decoding="async" src="assets/guide-games.webp" alt="Настольные игры">
+                  <div>
+                    <time>Досуг</time>
+                    <h4>Настольные игры</h4>
+                    <p>Шашки, шахматы, дурак и нарды прямо за столом в таверне.</p>
+                    <button class="craft-open" type="button" data-craft-title="Доски для игр">Как скрафтить</button><div class="craft-source" hidden><div class="craft-panel-grid"><figure><div class="craft-mini" aria-label="Крафт шашек"><div class="craft-grid"><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span><span><img src="assets/craft/spruce-planks.webp" alt="Еловые доски" title="Еловые доски"></span><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span><span><img src="assets/craft/spruce-planks.webp" alt="Еловые доски" title="Еловые доски"></span><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span><span><img src="assets/craft/spruce-planks.webp" alt="Еловые доски" title="Еловые доски"></span><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span><span><img src="assets/craft/spruce-planks.webp" alt="Еловые доски" title="Еловые доски"></span><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/game-checkers.webp" alt="Шашки"></div></div><figcaption>Шашки</figcaption></figure><figure><div class="craft-mini" aria-label="Крафт шахмат"><div class="craft-grid"><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span><span><img src="assets/craft/spruce-planks.webp" alt="Еловые доски" title="Еловые доски"></span><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span><span><img src="assets/craft/spruce-planks.webp" alt="Еловые доски" title="Еловые доски"></span><span><img src="assets/craft/gold-ingot.webp" alt="Золотой слиток" title="Золотой слиток"></span><span><img src="assets/craft/spruce-planks.webp" alt="Еловые доски" title="Еловые доски"></span><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span><span><img src="assets/craft/spruce-planks.webp" alt="Еловые доски" title="Еловые доски"></span><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/game-chess.webp" alt="Шахматы"></div></div><figcaption>Шахматы</figcaption></figure><figure><div class="craft-mini" aria-label="Крафт нард"><div class="craft-grid"><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span><span><img src="assets/craft/spruce-planks.webp" alt="Еловые доски" title="Еловые доски"></span><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span><span><img src="assets/craft/spruce-planks.webp" alt="Еловые доски" title="Еловые доски"></span><span><img src="assets/craft/bone.webp" alt="Кость" title="Кость"></span><span><img src="assets/craft/spruce-planks.webp" alt="Еловые доски" title="Еловые доски"></span><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span><span><img src="assets/craft/spruce-planks.webp" alt="Еловые доски" title="Еловые доски"></span><span><img src="assets/craft/birch-planks.webp" alt="Берёзовые доски" title="Берёзовые доски"></span></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/game-nardy.webp" alt="Нарды"></div></div><figcaption>Нарды</figcaption></figure><figure><div class="craft-mini" aria-label="Крафт карт"><div class="craft-grid"><span><img src="assets/craft/paper.webp" alt="Бумага" title="Бумага"></span><span><img src="assets/craft/paper.webp" alt="Бумага" title="Бумага"></span><span><img src="assets/craft/paper.webp" alt="Бумага" title="Бумага"></span><span><img src="assets/craft/paper.webp" alt="Бумага" title="Бумага"></span><span><img src="assets/craft/ink-sac.webp" alt="Чернильный мешок" title="Чернильный мешок"></span><span><img src="assets/craft/paper.webp" alt="Бумага" title="Бумага"></span><span><img src="assets/craft/paper.webp" alt="Бумага" title="Бумага"></span><span><img src="assets/craft/paper.webp" alt="Бумага" title="Бумага"></span><span><img src="assets/craft/paper.webp" alt="Бумага" title="Бумага"></span></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/game-cards.webp" alt="Карты"></div></div><figcaption>Карты для дурака</figcaption></figure></div></div>
+                  </div>
+                </article>
+                <article class="guide-card">
+                  <img loading="lazy" decoding="async" src="assets/guide-forge.webp" alt="Ковка">
+                  <div>
+                    <time>Ремесло</time>
+                    <h4>Ковка</h4>
+                    <p>Куй оружие и броню сам: чем точнее удары, тем лучше вещь.</p>
+                    <button class="craft-open" type="button" data-craft-title="Молот">Как скрафтить молот</button><div class="craft-source" hidden><div class="craft-variants">
+                      <figure class="craft-variant" data-tab="Деревянный" data-icon="assets/craft/hammer-wooden.webp?v=2"><div class="craft-mini"><div class="craft-grid" data-pattern="MMM,MSM, S " data-m="assets/craft/oak-planks.webp?v=2|Любые доски"></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/hammer-wooden.webp?v=2" alt="Деревянный молот"></div></div><figcaption>Деревянный</figcaption></figure>
+                      <figure class="craft-variant" data-tab="Каменный" data-icon="assets/craft/hammer-stone.webp"><div class="craft-mini"><div class="craft-grid" data-pattern="MMM,MSM, S " data-m="assets/craft/cobblestone.webp?v=2|Булыжник"></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/hammer-stone.webp" alt="Каменный молот"></div></div><figcaption>Каменный</figcaption></figure>
+                      <figure class="craft-variant" data-tab="Медный" data-icon="assets/craft/hammer-copper.webp"><div class="craft-mini"><div class="craft-grid" data-pattern="MMM,MSM, S " data-m="assets/craft/copper-ingot.webp?v=2|Медный слиток"></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/hammer-copper.webp" alt="Медный молот"></div></div><figcaption>Медный</figcaption></figure>
+                      <figure class="craft-variant" data-tab="Золотой" data-icon="assets/craft/hammer-golden.webp"><div class="craft-mini"><div class="craft-grid" data-pattern="MMM,MSM, S " data-m="assets/craft/gold-ingot.webp|Золотой слиток"></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/hammer-golden.webp" alt="Золотой молот"></div></div><figcaption>Золотой</figcaption></figure>
+                      <figure class="craft-variant" data-tab="Железный" data-icon="assets/craft/hammer-iron.webp"><div class="craft-mini"><div class="craft-grid" data-pattern="MMM,MSM, S " data-m="assets/craft/iron-ingot.webp|Железный слиток"></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/hammer-iron.webp" alt="Железный молот"></div></div><figcaption>Железный</figcaption></figure>
+                      <figure class="craft-variant" data-tab="Алмазный" data-icon="assets/craft/hammer-diamond.webp"><div class="craft-mini"><div class="craft-grid" data-pattern="MMM,MSM, S " data-m="assets/craft/diamond.webp?v=2|Алмаз"></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/hammer-diamond.webp" alt="Алмазный молот"></div></div><figcaption>Алмазный</figcaption></figure>
+                      <figure class="craft-variant" data-tab="Незеритовый" data-icon="assets/craft/hammer-netherite.webp"><div class="craft-mini"><div class="craft-grid" data-pattern="MMM,MSM, S " data-m="assets/craft/netherite-ingot.webp?v=2|Незеритовый слиток"></div><span class="craft-arrow" aria-hidden="true">→</span><div class="craft-result"><img src="assets/craft/hammer-netherite.webp" alt="Незеритовый молот"></div></div><figcaption>Незеритовый</figcaption></figure>
+                    </div></div>
+                    <button class="craft-open" type="button" data-craft-title="Плавильня" data-craft-label="Постройка">Как построить плавильню</button><div class="craft-source" hidden><div class="craft-variants">
+                      <figure class="craft-variant smeltery" data-tab="Каменная" data-icon="assets/craft/smeltery-stone.webp" data-c="assets/craft/smooth-stone.webp|Гладкий камень" data-k="assets/craft/stone.webp|Камень" data-w="assets/craft/clay.webp|Глина"><img class="smeltery-render" src="assets/craft/smeltery-stone.webp" alt="Каменная плавильня"><div class="smeltery-layers"></div></figure>
+                      <figure class="craft-variant smeltery" data-tab="Медная" data-icon="assets/craft/smeltery-copper.webp" data-c="assets/craft/copper-block.webp|Медный блок (любой)" data-k="assets/craft/granite.webp|Гранит" data-w="assets/craft/bricks.webp|Кирпичи"><img class="smeltery-render" src="assets/craft/smeltery-copper.webp" alt="Медная плавильня"><div class="smeltery-layers"></div></figure>
+                      <figure class="craft-variant smeltery" data-tab="Железная" data-icon="assets/craft/smeltery-iron.webp" data-c="assets/craft/iron-block.webp|Железный блок" data-k="assets/craft/polished-deepslate.webp|Полированный глубинный сланец" data-w="assets/craft/deepslate.webp|Глубинный сланец"><img class="smeltery-render" src="assets/craft/smeltery-iron.webp" alt="Железная плавильня"><div class="smeltery-layers"></div></figure>
+                    </div></div>
                   </div>
                 </article>
                 <article class="guide-card">
@@ -285,14 +331,6 @@
                   </div>
                 </article>
                 <article class="guide-card">
-                  <img loading="lazy" decoding="async" src="assets/guide-forge.webp" alt="Ковка">
-                  <div>
-                    <time>Ремесло</time>
-                    <h4>Ковка</h4>
-                    <p>Куй оружие и броню сам: чем точнее удары, тем лучше вещь.</p>
-                  </div>
-                </article>
-                <article class="guide-card">
                   <img loading="lazy" decoding="async" src="assets/guide-enchant.webp" alt="Чаровальня">
                   <div>
                     <time>Ремесло</time>
@@ -309,27 +347,11 @@
                   </div>
                 </article>
                 <article class="guide-card">
-                  <img loading="lazy" decoding="async" src="assets/guide-backpacks.webp" alt="Рюкзаки">
-                  <div>
-                    <time>Снаряжение</time>
-                    <h4>Рюкзаки</h4>
-                    <p>Пять уровней рюкзаков: от кожаного до незеритового.</p>
-                  </div>
-                </article>
-                <article class="guide-card">
                   <img loading="lazy" decoding="async" src="assets/guide-horn.webp" alt="Рог призыва">
                   <div>
                     <time>Путь</time>
                     <h4>Рог призыва</h4>
                     <p>Спрячь коня в рог и призывай его в любом месте.</p>
-                  </div>
-                </article>
-                <article class="guide-card">
-                  <img loading="lazy" decoding="async" src="assets/guide-games.webp" alt="Настольные игры">
-                  <div>
-                    <time>Досуг</time>
-                    <h4>Настольные игры</h4>
-                    <p>Шашки, шахматы, дурак и нарды прямо за столом в таверне.</p>
                   </div>
                 </article>
                 <article class="guide-card">
@@ -375,6 +397,6 @@
   <button class="scroll-top-button" type="button" data-scroll-top aria-label="Прокрутить страницу наверх" hidden>
     <span aria-hidden="true">↑</span>
   </button>
-  <script src="script.js"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>

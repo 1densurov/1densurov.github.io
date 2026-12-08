@@ -7,20 +7,20 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <title>MineReam Medieval</title>
-  <meta name="description" content="MineReam Medieval - средневековый RP сервер Minecraft: пять рас, голосовой чат, своя валюта на душах, Тотемы-приваты и кастомный мир.">
+  <meta name="description" content="MineReam Medieval - средневековый RP сервер Minecraft: 15 рас, голосовой чат, своя валюта на душах, Тотемы-приваты и кастомный мир.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MineReam Medieval">
   <meta property="og:title" content="MineReam Medieval - средневековый RP сервер Minecraft">
-  <meta property="og:description" content="Пять рас, голосовой чат, своя валюта на душах, Тотемы-приваты и кастомный мир. Java 1.21.11, play.mineream.ru">
+  <meta property="og:description" content="15 рас, голосовой чат, своя валюта на душах, Тотемы-приваты и кастомный мир. Java 1.21.11, play.mineream.ru">
   <meta property="og:url" content="https://mineream.ru/">
   <meta property="og:image" content="https://mineream.ru/assets/spawn-bridge.webp?v=2">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=23">
 </head>
 <body id="top">
   <div class="site-loader" data-site-loader>
     <div class="site-loader-glow"></div>
-    <img loading="lazy" decoding="async" src="assets/mineream-prefix.webp" alt="MineReam Medieval" class="site-loader-logo">
+    <img decoding="async" src="assets/mineream-prefix.webp" alt="MineReam Medieval" class="site-loader-logo">
     <div class="site-loader-line"><span></span></div>
   </div>
 
@@ -81,42 +81,22 @@
     <main>
       <section class="hero-section">
         <div class="hero-bg" aria-hidden="true">
-          <img src="assets/hero-world.webp" alt="">
+          <img src="assets/spawn-bridge.webp?v=2" alt="">
         </div>
-        <div class="container hero-layout">
-          <div class="hero-copy">
-            <h1>MineReam Medieval</h1>
-            <p>Средневековый RP сервер Minecraft с кастомным миром, персонажами и выживанием.</p>
-            <div class="hero-actions">
-              <a class="hero-action hero-action-primary" href="#start-playing">Начать играть</a>
-              <a class="hero-action" href="world.html#online">Онлайн-карта</a>
-            </div>
+        <div class="container hero-main" id="server">
+          <h1>MineReam Medieval</h1>
+          <p class="hero-lead">Средневековый RP-сервер с расами, своей валютой и живым общением.</p>
+          <div class="hero-join">
+            <button class="hero-action hero-action-primary" data-copy="play.mineream.ru" type="button">Скопировать IP</button>
           </div>
-          <article class="server-card" id="server">
-            <img src="assets/spawn-bridge.webp?v=2" alt="Спавн MineReam Medieval" class="server-card-image">
-            <div class="server-card-body">
-              <h2>Параметры входа</h2>
-              <div class="server-meta">
-                <span>Java 1.21.11</span>
-                <span>Discord авторизация</span>
-                <span>Кастомный мир</span>
-              </div>
-              <div class="map-links server-links">
-                <button class="map-link map-link-primary" data-copy="play.mineream.ru" type="button">
-                  <span><strong>play.mineream.ru</strong><small>Нажми, чтобы скопировать IP</small></span>
-                  <i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3h11a2 2 0 0 1 2 2v11h-2V5H8V3Zm-3 4h11a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Zm0 2v11h11V9H5Z"/></svg></i>
-                </button>
-                <button class="map-link" data-copy="eu.mineream.ru" type="button">
-                  <span><strong>eu.mineream.ru</strong><small>Для игроков не из России</small></span>
-                  <i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3h11a2 2 0 0 1 2 2v11h-2V5H8V3Zm-3 4h11a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Zm0 2v11h11V9H5Z"/></svg></i>
-                </button>
-              </div>
-              <span class="hero-online-status is-checking" id="hero-online-status" data-server-status role="status" aria-live="polite">
-                <span class="status-indicator" id="status-indicator" aria-hidden="true"></span>
-                <span class="status-text" id="status-text" data-server-status-text>Проверяем сервер • Игроков: — / 99</span>
-              </span>
-            </div>
-          </article>
+          <div class="hero-sub">
+            <span class="hero-online-status is-checking" id="hero-online-status" data-server-status role="status" aria-live="polite">
+              <span class="status-indicator" id="status-indicator" aria-hidden="true"></span>
+              <span class="status-text" id="status-text" data-server-status-text>Проверяем сервер…</span>
+            </span>
+            <span class="hero-sub-dot" aria-hidden="true">•</span>
+            <span>Java 1.21.11</span>
+          </div>
         </div>
       </section>
 
@@ -168,44 +148,6 @@
         </div>
       </section>
 
-      <section class="section start-playing-section" id="start-playing">
-        <div class="container section-head centered">
-          <h2>Как начать</h2>
-        </div>
-        <div class="container start-steps-grid">
-          <article class="start-step-card">
-            <span class="start-step-number">01</span>
-            <div>
-              <h3>Вступи в Discord</h3>
-              <p>Присоединись к сообществу и получи роль MineReam — она нужна для доступа на основной сервер.</p>
-              <a class="start-step-link" href="https://discord.gg/bby9jnJpbg" target="_blank" rel="noreferrer">Открыть Discord ↗</a>
-            </div>
-          </article>
-          <article class="start-step-card">
-            <span class="start-step-number">02</span>
-            <div>
-              <h3>Получи код</h3>
-              <p>Зайди с Minecraft Java 1.21.11 на <button type="button" data-copy="play.mineream.ru">play.mineream.ru</button>. Сервер покажет код привязки.</p>
-            </div>
-          </article>
-          <article class="start-step-card">
-            <span class="start-step-number">03</span>
-            <div>
-              <h3>Создай персонажа</h3>
-              <p>Введи код в Discord кнопкой, пройди вступление, выбери <a class="start-step-link" href="races.html">расу</a> и уникальное средневековое имя на кириллице.</p>
-            </div>
-          </article>
-        </div>
-        <div class="container start-connect-wrap">
-          <div class="start-connect-compact">
-            <span>IP сервера</span>
-            <strong>play.mineream.ru</strong>
-            <button class="start-copy-button" data-copy="play.mineream.ru" type="button">Скопировать</button>
-          </div>
-          <p>Для входа потребуется привязка Minecraft к Discord.</p>
-        </div>
-      </section>
-
       <section class="section video-section">
         <div class="container section-head centered">
           <h2>Видео проекта</h2>
@@ -219,42 +161,60 @@
         </div>
       </section>
 
+      <section class="section start-playing-section" id="start-playing">
+        <div class="container section-head centered">
+          <h2>Как зайти</h2>
+        </div>
+        <div class="container start-steps-grid">
+          <article class="start-step-card">
+            <span class="start-step-number">01</span>
+            <div>
+              <h3>Вступи в Discord</h3>
+              <p>Там проходит вход и живёт сообщество.</p>
+              <a class="start-step-link" href="https://discord.gg/bby9jnJpbg" target="_blank" rel="noreferrer">Открыть Discord ↗</a>
+            </div>
+          </article>
+          <article class="start-step-card">
+            <span class="start-step-number">02</span>
+            <div>
+              <h3>Зайди на сервер</h3>
+              <p>Сервер покажет код привязки.</p>
+            </div>
+          </article>
+          <article class="start-step-card">
+            <span class="start-step-number">03</span>
+            <div>
+              <h3>Введи код</h3>
+              <p>Нажми «Ввести код» в Discord и выбери <a class="start-step-link" href="races.html">расу</a>.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+
       <section class="section faq-section" id="faq">
         <div class="container section-head centered">
           <h2>Частые вопросы</h2>
         </div>
         <div class="container faq-list">
           <details class="faq-item">
-            <summary><span>Как попасть на сервер?</span><i aria-hidden="true">＋</i></summary>
-            <div class="faq-answer"><p>Зайди на <button class="faq-accent faq-copy" type="button" data-copy="play.mineream.ru">play.mineream.ru</button>, узнай код привязки, затем открой Discord, канал «как-зайти», нажми «Ввести код» и впиши его.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary><span>Какие есть расы?</span><i aria-hidden="true">＋</i></summary>
-            <div class="faq-answer"><p>15 народов: от людей, эльфов и дварфов до тритонов, оборотней и вампиров. У каждого своя способность на Shift + F. Подробнее — на странице <a class="faq-accent" href="races.html">Расы</a>.</p></div>
-          </details>
-          <details class="faq-item">
             <summary><span>Можно ли играть без Discord?</span><i aria-hidden="true">＋</i></summary>
-            <div class="faq-answer"><p>Нет. Discord нужен для привязки аккаунта, доступа к серверу и связи с администрацией.</p></div>
+            <div class="faq-answer"><p>Нет, через Discord проходит вход и связь с администрацией.</p></div>
           </details>
           <details class="faq-item">
-            <summary><span>Нужна ли лицензия Minecraft?</span><i aria-hidden="true">＋</i></summary>
-            <div class="faq-answer"><p>Можно заходить и с лицензии, и с пиратского аккаунта.</p></div>
+            <summary><span>Нужна ли лицензия?</span><i aria-hidden="true">＋</i></summary>
+            <div class="faq-answer"><p>Нет, можно заходить и с пиратки. Нужна Java Edition 1.21.11.</p></div>
           </details>
           <details class="faq-item">
-            <summary><span>Какая версия нужна?</span><i aria-hidden="true">＋</i></summary>
-            <div class="faq-answer"><p>Нужна Minecraft Java Edition 1.21.11. Bedrock Edition сейчас не поддерживается.</p></div>
+            <summary><span>Нужны ли моды?</span><i aria-hidden="true">＋</i></summary>
+            <div class="faq-answer"><p>Нет. Советуем <a class="faq-accent" href="https://modrinth.com/plugin/simple-voice-chat" target="_blank" rel="noreferrer">Simple Voice Chat</a> и <a class="faq-accent" href="https://modrinth.com/mod/emotecraft" target="_blank" rel="noreferrer">Emotecraft</a>.</p></div>
           </details>
           <details class="faq-item">
-            <summary><span>Нужно ли устанавливать моды?</span><i aria-hidden="true">＋</i></summary>
-            <div class="faq-answer"><p>Для входа моды не нужны. Рекомендуем <a class="faq-accent" href="https://modrinth.com/plugin/simple-voice-chat" target="_blank" rel="noreferrer">Simple Voice Chat</a> и <a class="faq-accent" href="https://modrinth.com/mod/emotecraft" target="_blank" rel="noreferrer">Emotecraft</a>.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary><span>Какие RP-команды есть?</span><i aria-hidden="true">＋</i></summary>
-            <div class="faq-answer"><p>Для отыгрыша доступны <span class="faq-accent">/me</span>, <span class="faq-accent">/do</span>, <span class="faq-accent">/try</span> и <span class="faq-accent">/ooc</span>.</p></div>
+            <summary><span>Как отыгрывать?</span><i aria-hidden="true">＋</i></summary>
+            <div class="faq-answer"><p>Команды <span class="faq-accent">/me</span>, <span class="faq-accent">/do</span>, <span class="faq-accent">/try</span> и <span class="faq-accent">/ooc</span>. Подробнее в <a class="faq-accent" href="guides.html#roleplay">гайдах</a>.</p></div>
           </details>
         </div>
-      </section>
-      <div class="container page-vote">Голосовать:
+      </section>      <div class="container page-vote">Голосовать:
         <a href="https://hotmc.ru/vote-235838" target="_blank" rel="noreferrer">HotMC</a> ·
         <a href="https://minecraftrating.ru/vote/272748/" target="_blank" rel="noreferrer">MinecraftRating</a> ·
         <a href="https://top-minecrafter.com/server/mineream-mediavel/" target="_blank" rel="noreferrer">Top-Minecrafter</a>
@@ -291,5 +251,5 @@
     <span aria-hidden="true">↑</span>
   </button>
   <div class="toast" hidden>IP скопирован</div>
-  <script src="script.js"></script></body>
+  <script src="script.js?v=7"></script></body>
 </html>
