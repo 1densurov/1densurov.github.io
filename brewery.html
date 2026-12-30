@@ -8,7 +8,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <title>Brewery - MineReam</title>
   <meta name="description" content="Гайд по Brewery на MineReam: как варить напитки и полный список рецептов.">
-  <link rel="stylesheet" href="styles.css?v=23">
+  <link rel="stylesheet" href="styles.css?v=33">
 </head>
 <body>
   <div class="site-loader" data-site-loader>
@@ -74,7 +74,7 @@
       <section class="rules-hero guides-hero brewery-hero">
         <div class="container rules-hero-inner">
           <h1>Рецепты Brewery</h1>
-          <p>Все напитки MineReam: ингредиенты, варка, выдержка и эффекты</p>
+          <p>Все напитки MineReam</p>
         </div>
       </section>
 
@@ -91,130 +91,50 @@
           </aside>
 
           <div class="guides-content">
-
-            <section class="guide-category brewery-howto" id="guide">
+            <section class="guide-category brewery-howto brewery-guide-updated" id="guide">
               <h3>Как варить напитки</h3>
+              <article class="brewery-guide-intro-panel">
+                <div><h4>Основные этапы приготовления</h4></div>
+                <ol class="brewery-stage-strip"><li><span>01</span>Варка</li><li><span>02</span>Перегонка</li><li><span>03</span>Выдержка</li></ol>
+              </article>
               <div class="brewery-process-list">
                 <article class="brewery-process-card">
-                  <figure style="--guide-image: url('assets/brewery-boiling.webp')">
-                    <img src="assets/brewery-boiling.webp" alt="Варка напитка в котле" loading="lazy">
-                  </figure>
-                  <div class="brewery-process-content">
-                    <time>01</time>
-                    <h4>Варка в котле</h4>
-                    <p>С этого начинается любой напиток. В котёл добавляются вода, тепло и ингредиенты.</p>
-
-                    <div class="brewery-process-columns">
-                      <div>
-                        <h5>Что нужно</h5>
-                        <ul>
-                          <li>Котёл с водой.</li>
-                          <li>Источник огня под котлом.</li>
-                          <li>Ингредиенты из рецепта.</li>
-                        </ul>
-                      </div>
-                      <div>
-                        <h5>Действия</h5>
-                        <ol>
-                          <li>Наполните котёл водой.</li>
-                          <li>Разместите под ним огонь.</li>
-                          <li>Добавьте ингредиенты ПКМ по котлу.</li>
-                          <li>Подождите нужное время варки.</li>
-                          <li>Разлейте напиток в бутылочки.</li>
-                        </ol>
-                      </div>
-                    </div>
-
-                    <p class="brewery-guide-note">
-                      Источником тепла может быть огонь, лава, магма-блок или костёр.
-                    </p>
-                    <p class="brewery-guide-note is-danger">
-                      Если переварить напиток, результат может испортиться.
-                    </p>
-                  </div>
-                </article>
-
+<figure class="brewery-guide-figure is-filled" style="--guide-image: url('assets/brewery-guide-cauldron.webp')"><img src="assets/brewery-guide-cauldron.webp" alt="Котёл с водой над огнём" loading="lazy"></figure>
+<div class="brewery-process-content"><time>01</time><h4>Варка в котле</h4><p>Подготовьте котёл, источник тепла, ингредиенты и пустые бутылочки.</p><div class="brewery-process-columns"><div><h5>Что нужно</h5><ul><li>Котёл с водой</li><li>Огонь, лава, магма-блок или костёр</li><li>Ингредиенты из рецепта</li><li>Пустые бутылочки</li></ul></div><div><h5>Как варить</h5><ol><li>Разместите источник тепла под котлом.</li><li>Добавьте нужные ингредиенты ПКМ по котлу.</li><li>Дождитесь времени из рецепта.</li><li>Разлейте напиток ПКМ пустой бутылочкой.</li></ol></div></div><p class="brewery-guide-note">1 минута варки = 1 минута реального времени.</p></div>
+</article>
                 <article class="brewery-process-card">
-                  <figure style="--guide-image: url('assets/brewery-distillation.webp')">
-                    <img src="assets/brewery-distillation.webp" alt="Дистилляция напитка в варочной стойке" loading="lazy">
-                  </figure>
-                  <div class="brewery-process-content">
-                    <time>02</time>
-                    <h4>Дистилляция</h4>
-                    <p>Нужна только тем рецептам, где указано количество прогонов.</p>
-
-                    <div class="brewery-process-columns">
-                      <div>
-                        <h5>Как выглядит</h5>
-                        <ol>
-                          <li>Поставьте бутылочки в варочную стойку.</li>
-                          <li>Положите светопыль в верхний слот.</li>
-                          <li>Дождитесь завершения цикла.</li>
-                          <li>Повторите, если рецепт требует ещё прогон.</li>
-                        </ol>
-                      </div>
-                      <div>
-                        <h5>На что влияет</h5>
-                        <ul>
-                          <li>Убирает грубость напитка.</li>
-                          <li>Помогает получить нужное качество.</li>
-                          <li>Для некоторых крепких напитков обязательна.</li>
-                        </ul>
-                      </div>
-                    </div>
-
-                    <p class="brewery-guide-note">
-                      Если в рецепте указано 0× перегонки, этот этап можно пропустить.
-                    </p>
-                  </div>
-                </article>
-
+<figure class="brewery-guide-figure"><img src="assets/brewery-guide-clock.webp" alt="Крафт часов из четырёх золотых слитков и красной пыли" loading="lazy"></figure>
+<div class="brewery-process-content"><time>Контроль времени</time><h4>Часы</h4><p>Скрафтите часы из 4 золотых слитков и 1 красной пыли.</p><ol><li>Возьмите часы в руку и нажмите ПКМ по котлу.</li><li>В чате появится время варки.</li><li>Когда оно совпадёт с рецептом, разлейте напиток.</li></ol><p class="brewery-guide-note">Время можно засекать и без часов.</p></div>
+</article>
                 <article class="brewery-process-card">
-                  <figure style="--guide-image: url('assets/brewery-aging.webp')">
-                    <img src="assets/brewery-aging.webp" alt="Выдержка напитков в бочках" loading="lazy">
-                  </figure>
-                  <div class="brewery-process-content">
-                    <time>03</time>
-                    <h4>Выдержка в бочке</h4>
-                    <p>Выдержка делает напиток ближе к нужному рецепту и часто влияет на качество.</p>
-
-                    <div class="brewery-process-columns">
-                      <div>
-                        <h5>Общий принцип</h5>
-                        <ol>
-                          <li>Постройте подходящую бочку.</li>
-                          <li>Положите напиток внутрь.</li>
-                          <li>Подождите нужное время.</li>
-                          <li>Заберите готовый результат.</li>
-                        </ol>
-                      </div>
-                      <div>
-                        <h5>Размеры бочек</h5>
-                        <ul>
-                          <li>Маленькая бочка.</li>
-                          <li>Средняя бочка.</li>
-                          <li>Большая бочка.</li>
-                        </ul>
-                      </div>
-                    </div>
-
-                    <p class="brewery-guide-note">
-                      Тип дерева в бочке важен, если он указан в рецепте.
-                    </p>
-                  </div>
+<figure class="brewery-guide-figure"><img src="assets/brewery-guide-distill.webp" alt="Зельеварка со светопылью и тремя бутылочками" loading="lazy"></figure>
+<div class="brewery-process-content"><time>02</time><h4>Дистилляция</h4><p>Этот этап нужен только напиткам, для которых в рецепте указана перегонка.</p><ol><li>Поместите бутылочки в варочную стойку.</li><li>Положите светопыль в верхний слот.</li><li>Дождитесь завершения полного цикла.</li><li>Повторите, если рецепт требует несколько прогонов.</li></ol><p class="brewery-guide-note">2× перегонки — два полных цикла.</p></div>
+</article>
+                <article class="brewery-important-panel brewery-aging-panel">
+                  <div class="brewery-process-content"><time>03</time><h4>Выдержка в бочке</h4><p>Если в рецепте предусмотрена выдержка, положите бутылочки в подходящую бочку, дождитесь нужного срока и заберите результат.</p>
+                  <div class="brewery-stats-row"><span>Обычная <b>до 6 напитков</b></span><span>Маленькая <b>9 слотов</b></span><span>Большая <b>27 слотов</b></span></div>
+                  <p class="brewery-guide-note">1 год выдержки = 20 минут реального времени.</p><p class="brewery-guide-note">Порода дерева влияет на качество напитка.</p><p class="brewery-guide-note">Обычная ванильная бочка считается дубовой.</p></div>
                 </article>
+                <div class="brewery-barrel-grid">
+                  <article class="brewery-process-card">
+<figure class="brewery-guide-figure"><img src="assets/brewery-guide-small-barrel.webp" alt="Обычная и маленькая сборная бочки с табличкой barrel" loading="lazy"></figure>
+<div class="brewery-process-content"><time>9 слотов</time><h4>Маленькая бочка</h4><p>8 деревянных ступенек и 1 табличка.</p><ol><li>Соберите корпус из ступенек, как на рисунке.</li><li>Прикрепите табличку спереди внизу, как на рисунке.</li><li>Напишите на первой строке <strong>barrel</strong>.</li><li>Дождитесь сообщения о создании.</li></ol></div>
+</article>
+                  <article class="brewery-process-card">
+<figure class="brewery-guide-figure"><img src="assets/brewery-guide-large-barrel.webp" alt="Большая сборная бочка с забором и табличкой barrel" loading="lazy"></figure>
+<div class="brewery-process-content"><time>27 слотов</time><h4>Большая бочка</h4><p>16 деревянных ступенек, 18 досок той же породы, 1 забор и 1 табличка.</p><ol><li>Соберите корпус, как на рисунке.</li><li>Спереди снизу разместите забор, над ним табличку.</li><li>На первой строке таблички напишите <strong>barrel</strong>.</li><li>Откройте готовую бочку ПКМ.</li></ol></div>
+</article>
+                </div>
+                <article class="brewery-process-card">
+<figure class="brewery-guide-figure"><img src="assets/brewery-guide-sealing.webp" alt="Крафт стола закупорки из двух бутылочек и четырёх досок" loading="lazy"></figure>
+<div class="brewery-process-content"><time>Хранение</time><h4>Закупорка напитков</h4><p>Стол закупорки фиксирует качество готового напитка.</p><ol><li>Скрафтите стол из 2 стеклянных бутылочек и 4 досок.</li><li>Установите и откройте его ПКМ.</li><li>Поместите готовые напитки внутрь и закройте интерфейс.</li><li>Заберите запечатанные бутылочки.</li></ol><p class="brewery-guide-note">Закупорка не обязательна, но удобна для хранения.</p></div>
+</article>
+                <article class="brewery-process-card">
+<figure class="brewery-guide-figure is-filled" style="--guide-image: url('assets/brewery-guide-crown.webp')"><img src="assets/brewery-guide-crown.webp" alt="Красные лепестки, золотые самородки, сладкие ягоды и готовый напиток" loading="lazy"></figure>
+<div class="brewery-process-content"><time>Пример рецепта</time><h4>Напиток Короны</h4><p>Попробуйте пройти все этапы на одном рецепте.</p><div class="brewery-process-columns"><div><h5>Ингредиенты</h5><ul><li>4 красных лепестка (мак или розовый куст)</li><li>2 золотых самородка</li><li>2 сладкие ягоды</li></ul></div><div><h5>Приготовление</h5><ol><li>Варите 14 минут.</li><li>Разлейте и перегоните 2 раза.</li><li>Выдержите в дубовой бочке 26 лет (8 ч 40 мин).</li><li>Заберите напиток; при желании закупорьте.</li></ol></div></div><p class="brewery-guide-note">При соблюдении условий получится <strong>Пепельный напиток Короны</strong>.</p></div>
+</article>
               </div>
-
-              <article class="brewery-important-panel">
-                <h4>Важные моменты</h4>
-                <ul>
-                  <li>Храните готовые напитки в сундуках, чтобы не потерять результат.</li>
-                  <li>Бочки можно ставить рядом, но лучше не встраивать их вплотную в деревянные стены.</li>
-                  <li>Если рецепт требует выдержку или дистилляцию, пропуск этапа почти всегда ухудшит качество.</li>
-                  <li>Время варки, дерево бочки и количество прогонов смотрите прямо в рецепте ниже.</li>
-                  <li>Особые ингредиенты (Эльфийский лист, Сонная пыльца и другие) не крафтятся — что подходит, смотрите в разделе «Ингредиенты».</li>
-                </ul>
-              </article></section>
+            </section>
 
             <section class="guide-category" id="recipes">
               <h3>Рецепты</h3>

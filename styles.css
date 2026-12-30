@@ -1214,7 +1214,7 @@ h3 {
 }
 .guides-sidebar {
   position: sticky;
-  top: 22px;
+  top: 96px;
   padding: 20px;
   border: 1px solid var(--line);
   background: rgba(18, 25, 31, 0.62);
@@ -1259,7 +1259,7 @@ h3 {
 .guide-category {
   display: grid;
   gap: 14px;
-  scroll-margin-top: 24px;
+  scroll-margin-top: 100px;
 }
 .guide-category > h3 {
   margin: 0;
@@ -3478,4 +3478,48 @@ button, input, select, textarea { font-family: inherit; }
 /* Картинка карточки гайда всегда во всю высоту плашки */
 @media (min-width: 761px) {
   .guide-card:not(.guide-card-wide) > img[src*="assets/guide-"] { height: 100%; min-height: 100%; object-fit: cover; align-self: stretch; }
+}
+/* Обновлённый гайд Brewery: горизонтальные иллюстрации */
+.brewery-guide-updated .brewery-process-card { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: start; }
+.brewery-guide-updated .brewery-guide-figure { min-height: 0; aspect-ratio: auto; display: block; align-self: start; }
+.brewery-guide-updated .brewery-guide-figure::before,
+.brewery-guide-updated .brewery-guide-figure::after { display: none; }
+.brewery-guide-updated .brewery-guide-figure img { width: 100%; max-width: none; aspect-ratio: 3 / 2; object-fit: contain; box-shadow: none; }
+.brewery-guide-updated .brewery-process-content > ol,
+.brewery-guide-updated .brewery-process-content > ul { margin: 0; padding-left: 20px; color: var(--muted); }
+.brewery-guide-updated .brewery-process-content > ol li + li,
+.brewery-guide-updated .brewery-process-content > ul li + li { margin-top: 7px; }
+.brewery-guide-updated .brewery-guide-intro-panel { grid-template-columns: 1fr; gap: 16px; }
+.brewery-guide-updated .brewery-stage-strip li { min-width: 0; }
+.brewery-guide-updated .brewery-aging-panel { padding: 0; }
+.brewery-guide-updated .brewery-aging-panel .brewery-stats-row { margin-top: 0; }
+.brewery-guide-updated .brewery-barrel-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.brewery-guide-updated .brewery-barrel-grid > .brewery-process-card { grid-template-columns: 1fr; align-content: start; }
+@media (max-width: 980px) {
+  .brewery-guide-updated .brewery-process-card { grid-template-columns: 1fr; }
+  .brewery-guide-updated .brewery-stage-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .brewery-guide-updated .brewery-barrel-grid { grid-template-columns: 1fr; }
+  .brewery-guide-updated .brewery-stage-strip { grid-template-columns: 1fr; }
+}
+
+/* Guide panels remain readable at intermediate desktop widths. */
+.brewery-guide-updated .brewery-process-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 981px) and (max-width: 1450px) {
+  .brewery-guide-updated .brewery-process-columns { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+  .brewery-guide-updated .brewery-process-columns { grid-template-columns: 1fr; }
+}
+/* Fill the illustration panel when its companion text is taller. */
+@media (min-width: 981px) {
+  .brewery-guide-updated .brewery-guide-figure.is-filled {
+    display: grid;
+    align-self: stretch;
+    place-items: center;
+    min-height: 100%;
+  }
+  .brewery-guide-updated .brewery-guide-figure.is-filled::before,
+  .brewery-guide-updated .brewery-guide-figure.is-filled::after { display: block; }
 }
