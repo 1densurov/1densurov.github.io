@@ -39,6 +39,7 @@ window.addEventListener('keydown', (event) => {
 const SERVER_IPS = [
   { ip: 'play.mineream.ru', title: 'Из России', note: 'Основной адрес' },
   { ip: 'eu.mineream.ru', title: 'Из других стран', note: 'Если основной не пускает' },
+  { ip: 'mineream.joinserver.xyz', title: 'Из других стран', note: 'Альтернативный адрес' },
 ];
 const copyText = async (value) => {
   try {
